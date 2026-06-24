@@ -1,0 +1,11 @@
+ats-scanner
+===========
+
+Vendored from https://github.com/santifer/career-ops (MIT).
+Original copyright (c) 2026 Santiago Fernandez de Valderrama.
+
+This repository is a subset, the ATS job scanner and its providers, extracted
+from career-ops for a personal job-search pipeline. It contains only the
+scanning code (scan.mjs, scan-ats-full.mjs, providers/, liveness-*.mjs) and is
+distributed under the same MIT License (see LICENSE). It does not include
+career-ops's CV generation, evaluation, tracker, dashboard, or agent modes.

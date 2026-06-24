@@ -1,0 +1,19 @@
+{
+  "name": "ats-scanner",
+  "version": "1.0.0",
+  "description": "Zero-token multi-ATS job scanner (vendored MIT subset of santifer/career-ops)",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "scan": "node scan.mjs",
+    "scan:full": "node scan-ats-full.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "js-yaml": "^4.1.1"
+  },
+  "optionalDependencies": {
+    "playwright": "1.61.0"
+  }
+}
